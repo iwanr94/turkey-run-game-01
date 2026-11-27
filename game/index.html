@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tom's Great Escape — Turkey Run</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1d12; }
+  body {
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    color: #f7e8c9; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  #wrap { width: min(960px, 96vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border: 4px solid #7a4a21; border-radius: 10px;
+    background: #f7c873; image-rendering: auto;
+  }
+  #hint {
+    margin-top: 10px; text-align: center; font-size: 14px; color: #e8c98f;
+    line-height: 1.5;
+  }
+  #hint b { color: #ffd98a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hint"><b>SPACE / ↑ / click</b> jump &nbsp;·&nbsp; <b>↓</b> slide &amp; hide in hay &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart<br>Help Tom the turkey outrun the farmer, dodge the oven and the carving knife, and escape Thanksgiving dinner.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
